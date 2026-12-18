@@ -1,0 +1,231 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Linux Security Lab</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101820;
+    color: white;
+}
+
+header {
+    background: #172630;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    color: #00e6a0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.hero {
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    color: #00e6a0;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #c3d0d8;
+    line-height: 1.8;
+}
+
+.btn {
+    display: inline-block;
+    background: #00e6a0;
+    color: #101820;
+    padding: 12px 25px;
+    margin-top: 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.container {
+    padding: 35px 8%;
+}
+
+.container h2 {
+    color: #00e6a0;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #1b2c37;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #29434e;
+}
+
+.card h3 {
+    color: #00e6a0;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #c3d0d8;
+    line-height: 1.7;
+}
+
+.terminal {
+    background: #050b0e;
+    padding: 25px;
+    border-radius: 10px;
+    color: #00e6a0;
+    line-height: 2;
+    overflow-wrap: anywhere;
+}
+
+.terminal span {
+    color: white;
+}
+
+.checklist {
+    background: #1b2c37;
+    padding: 25px;
+    border-radius: 10px;
+    line-height: 2.5;
+}
+
+input {
+    accent-color: #00e6a0;
+    margin-right: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #172630;
+    color: #9aabb5;
+    margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>LinuxLab_01</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#learn">Modules</a>
+        <a href="#commands">Commands</a>
+        <a href="#checklist">Checklist</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>Linux System Security Lab</h1>
+    <p>
+        Learn Linux permissions, manage system services,
+        configure firewall and improve system security.
+        <br>
+        Practice safely inside your Virtual Machine.
+    </p>
+    <a href="#learn" class="btn">Explore Lab</a>
+</section>
+
+<section class="container" id="learn">
+    <h2>Security Learning Modules</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>01. User Management</h3>
+            <p>Learn Linux users, groups and account management.</p>
+        </div>
+
+        <div class="card">
+            <h3>02. File Permissions</h3>
+            <p>Understand chmod, chown and read, write and execute permissions.</p>
+        </div>
+
+        <div class="card">
+            <h3>03. Service Management</h3>
+            <p>Check, update and manage unnecessary system services.</p>
+        </div>
+
+        <div class="card">
+            <h3>04. Firewall Security</h3>
+            <p>Learn UFW firewall status and basic security rules.</p>
+        </div>
+
+        <div class="card">
+            <h3>05. SSH Security</h3>
+            <p>Review SSH configuration and secure remote access settings.</p>
+        </div>
+
+        <div class="card">
+            <h3>06. System Updates</h3>
+            <p>Keep Linux packages updated and improve system protection.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="container" id="commands">
+    <h2>Basic Linux Commands</h2>
+
+    <div class="terminal">
+        <p>$ <span>whoami</span> — Check current user</p>
+        <p>$ <span>groups</span> — View user groups</p>
+        <p>$ <span>ls -l</span> — View file permissions</p>
+        <p>$ <span>chmod 644 file.txt</span> — Set file permissions</p>
+        <p>$ <span>sudo ufw status</span> — Check firewall status</p>
+        <p>$ <span>systemctl list-units --type=service</span> — View services</p>
+        <p>$ <span>sudo apt update</span> — Check package updates</p>
+    </div>
+</section>
+
+<section class="container" id="checklist">
+    <h2>Lab Progress Checklist</h2>
+
+    <div class="checklist">
+        <label><input type="checkbox"> Linux Virtual Machine Created</label><br>
+        <label><input type="checkbox"> Users and Groups Practised</label><br>
+        <label><input type="checkbox"> File Permissions Checked</label><br>
+        <label><input type="checkbox"> System Services Reviewed</label><br>
+        <label><input type="checkbox"> Firewall Status Checked</label><br>
+        <label><input type="checkbox"> SSH Settings Reviewed</label><br>
+        <label><input type="checkbox"> Screenshots Captured</label><br>
+        <label><input type="checkbox"> Lab Report Completed</label>
+    </div>
+</section>
+
+<footer>
+    <p>Linux Security Lab | Learn • Practice • Secure</p>
+    <p>Beginner Cybersecurity Project © 2026</p>
+</footer>
+
+</body>
+</html>
